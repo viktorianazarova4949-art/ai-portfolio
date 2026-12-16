@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7fbff">
+  <meta name="description" content="Виктория Назарова создаёт практичные AI- и веб-прототипы для малого бизнеса в Финляндии и странах Северной Европы.">
+  <title>Виктория Назарова — AI и разработка цифровых продуктов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f7fbff;--ink:#183b59;--muted:#607c94;--green:#287db5;--lime:#dceffc;--line:#d4e7f3;--white:#ffffff;--orange:#75bde8;--purple:#7560b3;--serif:Georgia,serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.mono,.eyebrow,.nav a,.tag,.project-label,.footer-note{font-family:'DM Mono',monospace}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--green)}
+    header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-family:Manrope,sans-serif;font-weight:800;font-size:16px;letter-spacing:-.04em}.brand span{color:var(--green)}.nav-right{display:flex;align-items:center;gap:32px}.nav a{font-size:11px;letter-spacing:.04em;text-transform:uppercase}.nav .contact-link{background:var(--ink);color:white;padding:13px 18px;border-radius:4px;transition:.2s}.nav .contact-link:hover,.button.dark:hover{background:var(--green)}
+    .hero{padding:90px 0 74px;display:grid;grid-template-columns:1.13fr .87fr;gap:70px;align-items:center}.hero h1{font:500 clamp(54px,7vw,92px)/.98 Manrope,sans-serif;letter-spacing:-.075em;margin:23px 0 25px;max-width:680px}.hero h1 em{font-family:var(--serif);font-weight:400;color:var(--green);letter-spacing:-.08em}.lead{max-width:550px;color:#52605a;font-size:18px;line-height:1.7;margin:0 0 30px}.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.button{display:inline-flex;align-items:center;gap:14px;padding:15px 20px;border-radius:4px;font-size:13px;font-weight:600;transition:.2s}.button.dark{background:var(--ink);color:white}.button.text{padding-left:0;color:var(--green)}.arrow{font-size:18px}.hero-note{margin-top:42px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:10px;align-items:center;font-size:12px;color:var(--muted)}.dot{width:7px;height:7px;border-radius:50%;background:#76a865;box-shadow:0 0 0 4px #76a86522}
+    .visual{position:relative;min-height:420px;display:grid;place-items:center}.orbit{position:absolute;width:370px;height:370px;border:1px solid #cad4c4;border-radius:50%}.orbit:before,.orbit:after{content:'';position:absolute;border:1px solid #cad4c4;border-radius:50%;inset:30px}.orbit:after{inset:62px}.visual-card{position:relative;width:min(340px,90%);background:var(--white);border:1px solid #e1e4dc;border-radius:9px;padding:24px;box-shadow:0 24px 70px #19322512;transform:rotate(-3deg)}.card-top{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}.badge{background:#e8f1dc;color:var(--green);border-radius:20px;padding:6px 9px;font:10px 'DM Mono',monospace}.visual-card h3{font:700 22px Manrope,sans-serif;letter-spacing:-.04em;margin:23px 0 4px}.visual-card p{color:var(--muted);font-size:12px;margin:0 0 20px}.meal-row{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-top:1px solid #edf0e9;font-size:12px}.meal-row strong{font:500 11px 'DM Mono',monospace;color:var(--green)}.mini-bars{height:60px;margin-top:12px;background:linear-gradient(90deg,transparent 24%,#e7e9e1 25%,transparent 26%,transparent 49%,#e7e9e1 50%,transparent 51%,transparent 74%,#e7e9e1 75%,transparent 76%);display:flex;align-items:end;justify-content:space-around;padding:0 18px}.mini-bars i{display:block;width:25px;border-radius:3px 3px 0 0;background:var(--green)}.mini-bars i:nth-child(1){height:42%}.mini-bars i:nth-child(2){height:75%;background:#89a982}.mini-bars i:nth-child(3){height:56%;background:var(--orange)}.mini-bars i:nth-child(4){height:88%;background:#c9d77c}.float-note{position:absolute;right:-4px;bottom:40px;background:var(--lime);padding:13px 16px;border-radius:4px;font:11px 'DM Mono',monospace;transform:rotate(4deg)}.float-stamp{position:absolute;left:8px;top:57px;background:var(--green);color:white;width:76px;height:76px;border-radius:50%;display:grid;place-items:center;text-align:center;font:10px/1.3 'DM Mono',monospace;transform:rotate(-12deg)}
+    .ribbon{background:var(--green);color:white;padding:16px 0}.ribbon-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.ribbon span{font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:#d9e8d9}.ribbon strong{font:500 13px Manrope,sans-serif}
+    section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px}.section-head h2{font:600 clamp(38px,5vw,58px)/1.05 Manrope,sans-serif;letter-spacing:-.07em;margin:12px 0 0}.section-head p{max-width:370px;color:var(--muted);line-height:1.6;font-size:14px;margin:0 0 5px}.projects{border-top:1px solid var(--line)}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.project{background:var(--white);border:1px solid #e3e5dc;border-radius:7px;overflow:hidden;transition:transform .25s,box-shadow .25s}.project:hover{transform:translateY(-4px);box-shadow:0 18px 50px #19322510}.project-art{height:245px;position:relative;overflow:hidden;background:#dce9d5;padding:28px}.project:nth-child(2) .project-art{background:#f1ddc6}.app-window{position:absolute;background:#fffef9;border:1px solid #dfe4d9;border-radius:7px;box-shadow:0 12px 35px #20342618}.lunch-window{width:70%;height:190px;top:32px;left:16%;padding:16px}.window-bar{height:12px;border-bottom:1px solid #e8eae4;display:flex;gap:4px;padding-bottom:10px}.window-bar i{width:5px;height:5px;background:#c8d3c3;border-radius:50%}.mock-title{font:700 15px Manrope,sans-serif;margin:17px 0 4px}.mock-sub{font-size:9px;color:#7a827c}.mock-pills{display:flex;gap:5px;margin:13px 0}.mock-pills b{font:8px 'DM Mono',monospace;padding:5px 7px;background:#edf2e8;border-radius:12px;color:var(--green)}.mock-products{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.mock-products i{height:54px;border-radius:4px;background:linear-gradient(145deg,#e5e9d8,#cad8bb);position:relative}.mock-products i:nth-child(2){background:linear-gradient(145deg,#f8e5c4,#e9bd7e)}.mock-products i:nth-child(3){background:linear-gradient(145deg,#f4d0be,#e5946c)}.mock-products i:after{content:'€ 2.40';position:absolute;bottom:5px;left:5px;font:8px 'DM Mono',monospace;color:#39443c}.nutri-window{width:73%;height:197px;top:28px;left:14%;padding:15px}.nutri-head{display:flex;align-items:center;justify-content:space-between;font:700 13px Manrope,sans-serif}.nutri-head small{font:8px 'DM Mono',monospace;color:var(--green);border:1px solid #cad7c1;padding:4px;border-radius:12px}.nutri-copy{font-size:9px;color:#69736c;margin:12px 0}.recipe-box{display:flex;gap:10px;align-items:center;background:#f5eee4;border-radius:5px;padding:9px;margin:8px 0}.food-art{width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#e8c97e 0 35%,#82a36f 36% 55%,#f4e3bf 56%);flex:none}.recipe-box span{font:600 10px Manrope,sans-serif}.recipe-box small{display:block;color:#758078;font:8px 'DM Mono',monospace;margin-top:4px}.ferment-tag{position:absolute;right:9%;bottom:22px;background:#fffef9;padding:9px 13px;border-radius:4px;box-shadow:0 8px 24px #20342614;font:9px 'DM Mono',monospace;color:var(--green)}.project-content{padding:24px 25px 26px}.project-label{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--green)}.project h3{font:650 25px Manrope,sans-serif;letter-spacing:-.05em;margin:10px 0}.project-content p{color:var(--muted);font-size:13px;line-height:1.65;margin:0;min-height:64px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 21px}.tag{font-size:9px;color:#52605a;border:1px solid var(--line);padding:6px 8px;border-radius:2px}.project-link{font:11px 'DM Mono',monospace;color:var(--green);border-bottom:1px solid #9cac95;padding-bottom:4px}.fineprint{font-size:10px!important;min-height:auto!important;margin-top:12px!important;color:#78817a!important}
+    .approach{background:#e9eee4}.approach-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.approach h2{font:600 clamp(38px,5vw,58px)/1.05 Manrope,sans-serif;letter-spacing:-.07em;margin:14px 0}.approach-intro{font-size:14px;line-height:1.7;color:var(--muted);max-width:350px}.steps{border-top:1px solid #cbd4c8}.step{display:grid;grid-template-columns:48px 1fr;gap:20px;padding:19px 0;border-bottom:1px solid #cbd4c8}.step-num{font:11px 'DM Mono',monospace;color:var(--green);padding-top:4px}.step h3{font:600 16px Manrope,sans-serif;margin:0 0 5px}.step p{font-size:12px;color:var(--muted);margin:0;line-height:1.6}
+    .contact{padding:96px 0 100px}.contact-box{background:var(--lime);padding:56px 60px;border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact-box h2{font:600 clamp(35px,5vw,58px)/1.02 Manrope,sans-serif;letter-spacing:-.07em;margin:12px 0;max-width:600px}.contact-box p{font-size:14px;color:#536044;margin:0}.contact .button{flex:none}.contact .button.dark:hover{background:#315c3f}.footer{border-top:1px solid var(--line);padding:23px 0 29px}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.footer-note{font-size:10px;color:var(--muted)}.footer-links{display:flex;gap:20px}.footer-links a{font:10px 'DM Mono',monospace;text-transform:uppercase;color:var(--green)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:22px;padding:65px 0 54px}.visual{min-height:360px}.orbit{width:320px;height:320px}.project-grid{grid-template-columns:1fr}.project-art{height:230px}.approach-grid{grid-template-columns:1fr;gap:28px}.contact-box{padding:38px;align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;flex-direction:column}.section-head p{max-width:500px}}
+    @media(max-width:520px){.wrap{width:min(100% - 32px,1160px)}header{height:65px}.nav-right{gap:15px}.nav-right>a:not(.contact-link){display:none}.nav .contact-link{padding:11px 13px}.hero h1{font-size:56px}.lead{font-size:16px}.visual{min-height:330px}.orbit{width:280px;height:280px}.float-stamp{left:0;top:34px}.float-note{right:0;bottom:25px}.ribbon-inner{flex-wrap:wrap;justify-content:flex-start}.ribbon-inner strong{width:100%;order:2}.ribbon-inner span{order:1}section{padding:68px 0}.project-content{padding:21px}.contact-box{padding:30px 24px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:15px}}
+    .orbit,.orbit:before,.orbit:after{border-color:#bfd9ea}
+    .hero h1 em{color:var(--purple)}
+    .brand span{color:var(--purple)}
+    .float-stamp{background:var(--purple)}
+    .ribbon{background:#4f78a6}
+    .visual-card{border-color:#d9eaf5;box-shadow:0 24px 70px #286c9518}
+    .badge{background:#e5f3fc}
+    .meal-row{border-top-color:#edf6fb}
+    .project{border-color:#daeaf4}
+    .project:hover{box-shadow:0 18px 50px #286c9518}
+    .project-art{background:#dceefa}
+    .project:nth-child(2) .project-art{background:#edf7fd}
+    .app-window{background:#ffffff;border-color:#d8e8f3;box-shadow:0 12px 35px #286c9518}
+    .window-bar{border-bottom-color:#e9f3f8}
+    .window-bar i{background:#bdd9ea}
+    .mock-pills b{background:#edf6fb}
+    .mock-products i{background:linear-gradient(145deg,#edf7fd,#b9dced)}
+    .mock-products i:nth-child(2){background:linear-gradient(145deg,#d9effa,#8fc4e2)}
+    .mock-products i:nth-child(3){background:linear-gradient(145deg,#e9f5fb,#69add4)}
+    .recipe-box{background:#edf7fd}
+    .food-art{background:radial-gradient(circle at 50% 50%,#a7d7ef 0 35%,#67add3 36% 55%,#edf7fd 56%)}
+    .ferment-tag{background:#ffffff;box-shadow:0 8px 24px #286c9518}
+    .approach{background:#edf6fb}
+    .steps,.step{border-color:#cbdfea}
+    .contact-box p{color:#58758a}
+    .contact .button.dark:hover{background:#1f6699}
+    .project-actions{display:flex;gap:18px;flex-wrap:wrap}
+    .lunch-window{overflow:hidden;padding:0}
+    .lunch-window .original-project-image{display:block;width:100%;height:100%;object-fit:cover}
+    .nutri-window{overflow:hidden;padding:0}
+    .nutri-window .original-project-image{display:block;width:100%;height:100%;object-fit:cover}
+    .nutri-window .original-project-image{filter:saturate(.72) brightness(.92)}
+    .nutri-site-mark{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:white;font:700 16px Manrope,sans-serif;text-shadow:0 2px 12px #183b59}
+    .nutri-site-mark i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#b8d9a5;color:#183b59;font-style:normal;font-size:17px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">VIKTORIA<span>.</span></a>
+      <nav class="nav-right" aria-label="Основная навигация">
+        <a href="#work">Проекты</a><a href="#approach">Как я работаю</a><a class="contact-link" href="#contact">Связаться <span class="arrow">↗</span></a><div class="languages" aria-label="Выбор языка"><a href="index.html">EN</a><a href="ru.html" class="active">RU</a><a href="fi.html">FI</a></div><div class="languages" aria-label="Выбор языка"><a href="index.html">EN</a><a href="ru.html" class="active">RU</a><a href="fi.html">FI</a></div>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">AI и разработка продуктов · Финляндия</div>
+        <h1>Небольшие идеи.<br><em>Полезный</em> AI.</h1>
+        <p class="lead">Создаю продуманные веб- и AI-прототипы, которые упрощают повседневные задачи. Открыта к небольшим пилотным проектам с командами в Финляндии и Северной Европе.</p>
+        <div class="hero-actions"><a class="button dark" href="#contact">Расскажите о своей задаче <span class="arrow">↗</span></a><a class="button text" href="#work">Посмотреть проекты <span class="arrow">↓</span></a></div>
+        <div class="hero-note"><i class="dot"></i> Открыта к первым клиентским проектам и сотрудничеству</div>
+      </div>
+      <div class="visual" aria-label="Иллюстрация приложения для планирования питания">
+        <div class="orbit"></div><div class="float-stamp">СОЗДАНО<br>С ЗАБОТОЙ<br>✳</div>
+        <div class="visual-card"><div class="card-top"><span>НА ЭТОЙ НЕДЕЛЕ · ФИНЛЯНДИЯ</span><span class="badge">планировщик меню</span></div><h3>Вкусно и продуманно.</h3><p>Идеи меню на удобную для вас неделю.</p><div class="meal-row"><span>Запечённые корнеплоды</span><strong>€ 2.40</strong></div><div class="meal-row"><span>Тёплая чечевичная тарелка</span><strong>€ 3.10</strong></div><div class="meal-row"><span>Сезонный суп</span><strong>€ 1.85</strong></div><div class="mini-bars"><i></i><i></i><i></i><i></i></div></div>
+        <div class="float-note">для жизни, а не только для презентации ↗</div>
+      </div>
+    </div>
+    <div class="ribbon"><div class="wrap ribbon-inner"><span>Направления</span><strong>Решения с AI</strong><strong>Полезные веб-приложения</strong><strong>Продуманные прототипы</strong></div></div>
+    <section class="projects" id="work">
+      <div class="wrap">
+        <div class="section-head"><div><div class="eyebrow">Самостоятельные проекты</div><h2>Проекты в развитии,<br>созданные с целью.</h2></div><p>Два практических проекта о том, как цифровые инструменты могут упростить планирование питания и повседневный выбор.</p></div>
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-art"><div class="app-window lunch-window"><img class="original-project-image" src="assets/lunch-budget-header.png" alt="Оригинальный интерфейс Lunch Budget Finland"></div></div>
+            <div class="project-content"><div class="project-label">01 / Планирование питания</div><h3>Lunch Budget Finland</h3><p>Многоязычное приложение с рецептами и планированием питания для Финляндии: идеи для бюджета и сезонный AI-помощник по рецептам.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 языка</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Цены и наличие продуктов приведены для примера и не обновляются в реальном времени.</p></div>
+          </article>
+          <article class="project">
+            <div class="project-art"><div class="app-window nutri-window"><img class="original-project-image" src="assets/nutrisuomi-lake.jpg" alt="Оригинальная визуальная тема NutriSuomi"><div class="nutri-site-mark"><i>N</i> NutriSuomi</div></div><div class="ferment-tag">✳ сезонно · два языка</div></div>
+            <div class="project-content"><div class="project-label">02 / Питание и AI</div><h3>NutriSuomi</h3><p>Сайт на финском и русском языках с идеями рецептов, местными продуктами и иллюстрированным руководством по ферментации.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">Финский / русский</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Список продуктов приведён для примера; материалы не являются медицинской рекомендацией.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="approach" id="approach">
+      <div class="wrap approach-grid"><div><div class="eyebrow">Простой процесс</div><h2>Начинаем с малого.<br>Быстро учимся.</h2><p class="approach-intro">Понятная задача, открытое общение и рабочий прототип, который можно оценить. Вместе выберем подходящий первый шаг.</p></div><div class="steps"><div class="step"><div class="step-num">01</div><div><h3>Обсуждаем задачу</h3><p>Разбираемся в проблеме, для кого она важна и каким может быть полезный результат.</p></div></div><div class="step"><div class="step-num">02</div><div><h3>Согласуем пилотный проект</h3><p>До начала работы определяем объём, сроки и конкретные следующие шаги.</p></div></div><div class="step"><div class="step-num">03</div><div><h3>Создаём и улучшаем</h3><p>Показываю рабочий прототип, собираю ваши отзывы и обсуждаю дальнейшие улучшения.</p></div></div></div></div>
+    </section>
+    <section class="contact" id="contact"><div class="wrap"><div class="contact-box"><div><div class="eyebrow">Есть небольшая идея?</div><h2>Давайте сделаем её полезной.</h2><p>Ищете практичный первый AI-проект? Напишите мне: viktoria.terijoki@gmail.com</p></div><a class="button dark" href="mailto:viktoria.terijoki@gmail.com">Написать на email <span class="arrow">↗</span></a></div></div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#top">VIKTORIA<span>.</span></a><div class="footer-note">Самостоятельные проекты · Finland · 2026</div><div class="footer-links"><a href="https://github.com/viktorianazarova4949-art" target="_blank" rel="noreferrer">GitHub ↗</a><a href="#top">Наверх ↑</a></div></div></footer>
+</body>
+</html>
