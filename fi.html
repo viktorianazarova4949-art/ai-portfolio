@@ -48,12 +48,16 @@
     .contact-box p{color:#58758a}
     .contact .button.dark:hover{background:#1f6699}
     .project-actions{display:flex;gap:18px;flex-wrap:wrap}
+    .languages{display:flex;align-items:center;gap:4px;padding-left:8px;border-left:1px solid var(--line)}
+    .languages a{padding:7px 8px;border-radius:4px;color:var(--muted)}
+    .languages a.active{background:var(--lime);color:var(--green);font-weight:700}
     .lunch-window{overflow:hidden;padding:0}
     .lunch-window .original-project-image{display:block;width:100%;height:100%;object-fit:cover}
     .nutri-window{overflow:hidden;padding:0}
     .nutri-window .original-project-image{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.72) brightness(.92)}
     .nutri-site-mark{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:white;font:700 16px Manrope,sans-serif;text-shadow:0 2px 12px #183b59}
     .nutri-site-mark i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#b8d9a5;color:#183b59;font-style:normal;font-size:17px}
+    @media(max-width:520px){.languages{gap:1px;padding-left:4px}.languages a{padding:6px 4px;font-size:9px}.nav-right{gap:8px}}
   </style>
 </head>
 <body>
@@ -61,7 +65,7 @@
     <div class="wrap nav">
       <a class="brand" href="#top">VIKTORIA<span>.</span></a>
       <nav class="nav-right" aria-label="Päävalikko">
-        <a href="#work">Projektit</a><a href="#approach">Työtapani</a><a class="contact-link" href="#contact">Ota yhteyttä <span class="arrow">↗</span></a><div class="languages" aria-label="Kielen valinta"><a href="index.html">EN</a><a href="ru.html">RU</a><a href="fi.html" class="active">FI</a></div><div class="languages" aria-label="Kielen valinta"><a href="index.html">EN</a><a href="ru.html">RU</a><a href="fi.html" class="active">FI</a></div>
+        <a href="#work">Projektit</a><a href="#approach">Työtapani</a><a class="contact-link" href="#contact">Ota yhteyttä <span class="arrow">↗</span></a><div class="languages" aria-label="Kielen valinta"><a href="ru.html" lang="ru">RU</a><a href="fi.html" class="active" aria-current="page" lang="fi">FI</a><a href="index.html" lang="en">EN</a></div>
       </nav>
     </div>
   </header>
