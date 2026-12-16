@@ -59,6 +59,19 @@
     .nutri-site-mark{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:white;font:700 16px Manrope,sans-serif;text-shadow:0 2px 12px #183b59}
     .nutri-site-mark i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#b8d9a5;color:#183b59;font-style:normal;font-size:17px}
     @media(max-width:520px){.languages{gap:1px;padding-left:4px}.languages a{padding:6px 4px;font-size:9px}.nav-right{gap:8px}}
+    .hero h1{letter-spacing:-.055em}
+    .hero h1 em{letter-spacing:-.055em}
+    .lead{font-size:17px;line-height:1.65}
+    .button,.nav .contact-link,.nav a{font-family:'DM Sans',sans-serif}
+    .tag,.project-label,.eyebrow,.footer-note,.step-num{font-size:11px}
+    .project-content p{font-size:15px;line-height:1.65;min-height:72px}
+    .project-link{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .project-link:hover{color:var(--purple);border-bottom-color:var(--purple)}
+    .project:hover{transform:translateY(-6px);box-shadow:0 20px 55px #286c9522}
+    .project-actions .project-link:first-child::after{content:' →'}
+    .project-art{overflow:hidden}
+    .original-project-image{transition:transform .35s ease}
+    .project:hover .original-project-image{transform:scale(1.025)}
   </style>
 </head>
 <body>
@@ -74,7 +87,7 @@
     <div class="wrap hero">
       <div>
         <div class="eyebrow">AI и разработка продуктов · Финляндия</div>
-        <h1>Небольшие идеи.<br><em>Полезный</em> AI.</h1>
+        <h1>Полезный AI для<br><em>повседневных задач.</em></h1>
         <p class="lead">Создаю продуманные веб- и AI-прототипы, которые упрощают повседневные задачи. Открыта к небольшим пилотным проектам с командами в Финляндии и Северной Европе.</p>
         <div class="hero-actions"><a class="button dark" href="#contact">Расскажите о своей задаче <span class="arrow">↗</span></a><a class="button text" href="#work">Посмотреть проекты <span class="arrow">↓</span></a></div>
         <div class="hero-note"><i class="dot"></i> Открыта к первым клиентским проектам и сотрудничеству</div>
@@ -88,15 +101,15 @@
     <div class="ribbon"><div class="wrap ribbon-inner"><span>Направления</span><strong>Решения с AI</strong><strong>Полезные веб-приложения</strong><strong>Продуманные прототипы</strong></div></div>
     <section class="projects" id="work">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Самостоятельные проекты</div><h2>Проекты в развитии,<br>созданные с целью.</h2></div><p>Два практических проекта о том, как цифровые инструменты могут упростить планирование питания и повседневный выбор.</p></div>
+        <div class="section-head"><div><div class="eyebrow">Избранные проекты</div><h2>Маленькие инструменты<br>для реальных задач.</h2></div><p>Два практичных проекта, которые делают планирование питания и повседневный выбор понятнее, быстрее и полезнее.</p></div>
         <div class="project-grid">
           <article class="project">
             <div class="project-art"><div class="app-window lunch-window"><img class="original-project-image" src="assets/lunch-budget-header.png" alt="Оригинальный интерфейс Lunch Budget Finland"></div></div>
-            <div class="project-content"><div class="project-label">01 / Планирование питания</div><h3>Lunch Budget Finland</h3><p>Многоязычное приложение с рецептами и планированием питания для Финляндии: идеи для бюджета и сезонный AI-помощник по рецептам.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 языка</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Цены и наличие продуктов приведены для примера и не обновляются в реальном времени.</p></div>
+            <div class="project-content"><div class="project-label">01 / Планирование питания</div><h3>Lunch Budget Finland</h3><p>Помогает сравнить идеи для обеда и спланировать неделю с учётом бюджета. Рецепты доступны на четырёх языках.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 языка</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Цены и наличие продуктов приведены для примера и не обновляются в реальном времени.</p></div>
           </article>
           <article class="project">
             <div class="project-art"><div class="app-window nutri-window"><img class="original-project-image" src="assets/nutrisuomi-lake.jpg" alt="Оригинальная визуальная тема NutriSuomi"><div class="nutri-site-mark"><i>N</i> NutriSuomi</div></div><div class="ferment-tag">✳ сезонно · два языка</div></div>
-            <div class="project-content"><div class="project-label">02 / Питание и AI</div><h3>NutriSuomi</h3><p>Сайт на финском и русском языках с идеями рецептов, местными продуктами и иллюстрированным руководством по ферментации.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">Финский / русский</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Список продуктов приведён для примера; материалы не являются медицинской рекомендацией.</p></div>
+            <div class="project-content"><div class="project-label">02 / Питание и AI</div><h3>NutriSuomi</h3><p>Помогает пользователям на финском и русском узнать о сезонных продуктах, подобрать рецепты и освоить простые техники ферментации.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">Финский / русский</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">ПОСМОТРЕТЬ САЙТ ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Список продуктов приведён для примера; материалы не являются медицинской рекомендацией.</p></div>
           </article>
         </div>
       </div>

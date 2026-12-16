@@ -58,6 +58,19 @@
     .nutri-site-mark{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:white;font:700 16px Manrope,sans-serif;text-shadow:0 2px 12px #183b59}
     .nutri-site-mark i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#b8d9a5;color:#183b59;font-style:normal;font-size:17px}
     @media(max-width:520px){.languages{gap:1px;padding-left:4px}.languages a{padding:6px 4px;font-size:9px}.nav-right{gap:8px}}
+    .hero h1{letter-spacing:-.055em}
+    .hero h1 em{letter-spacing:-.055em}
+    .lead{font-size:17px;line-height:1.65}
+    .button,.nav .contact-link,.nav a{font-family:'DM Sans',sans-serif}
+    .tag,.project-label,.eyebrow,.footer-note,.step-num{font-size:11px}
+    .project-content p{font-size:15px;line-height:1.65;min-height:72px}
+    .project-link{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .project-link:hover{color:var(--purple);border-bottom-color:var(--purple)}
+    .project:hover{transform:translateY(-6px);box-shadow:0 20px 55px #286c9522}
+    .project-actions .project-link:first-child::after{content:' →'}
+    .project-art{overflow:hidden}
+    .original-project-image{transition:transform .35s ease}
+    .project:hover .original-project-image{transform:scale(1.025)}
   </style>
 </head>
 <body>
@@ -73,7 +86,7 @@
     <div class="wrap hero">
       <div>
         <div class="eyebrow">Tekoäly ja tuotekehitys · Suomi</div>
-        <h1>Pieniä ideoita.<br><em>Hyödyllistä</em> tekoälyä.</h1>
+        <h1>Hyödyllistä tekoälyä<br><em>arkeen.</em></h1>
         <p class="lead">Rakennan harkittuja verkko- ja tekoälyprototyyppejä, jotka helpottavat arkea. Olen kiinnostunut pienistä pilottiprojekteista Suomessa ja Pohjoismaissa.</p>
         <div class="hero-actions"><a class="button dark" href="#contact">Kerro projektistasi <span class="arrow">↗</span></a><a class="button text" href="#work">Tutustu projekteihin <span class="arrow">↓</span></a></div>
         <div class="hero-note"><i class="dot"></i> Avoin ensimmäisille asiakasprojekteille ja yhteistyölle</div>
@@ -87,15 +100,15 @@
     <div class="ribbon"><div class="wrap ribbon-inner"><span>Painopisteet</span><strong>Tekoälyä hyödyntävät palvelut</strong><strong>Hyödylliset verkkosovellukset</strong><strong>Nopeat, harkitut prototyypit</strong></div></div>
     <section class="projects" id="work">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Omat projektit</div><h2>Kehitteillä olevia<br>tarkoituksenmukaisia projekteja.</h2></div><p>Kaksi käytännön projektia siitä, miten digitaaliset työkalut voivat helpottaa ruoan suunnittelua ja arjen valintoja.</p></div>
+        <div class="section-head"><div><div class="eyebrow">Valitut projektit</div><h2>Pieniä työkaluja<br>todellisiin tarpeisiin.</h2></div><p>Kaksi käytännön projektia, jotka tekevät ruoan suunnittelusta ja arjen valinnoista selkeämpää, nopeampaa ja hyödyllisempää.</p></div>
         <div class="project-grid">
           <article class="project">
             <div class="project-art"><div class="app-window lunch-window"><img class="original-project-image" src="assets/lunch-budget-header.png" alt="Lunch Budget Finland - alkuperäinen käyttöliittymä"></div></div>
-            <div class="project-content"><div class="project-label">01 / Ruoan suunnittelu</div><h3>Lunch Budget Finland</h3><p>Monikielinen resepti- ja ateriasuunnittelusovellus Suomeen, jossa on budjetti-ideoita ja sesonkireseptejä ehdottava avustaja.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 kieltä</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">AVAA SIVUSTO ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Kauppojen hinnat ja saatavuus ovat esimerkinomaisia, eivät reaaliaikaisia.</p></div>
+            <div class="project-content"><div class="project-label">01 / Ruoan suunnittelu</div><h3>Lunch Budget Finland</h3><p>Auttaa vertailemaan lounasideat ja suunnittelemaan koko viikon budjetin mukaan. Reseptejä on saatavilla neljällä kielellä.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 kieltä</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">AVAA SIVUSTO ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Kauppojen hinnat ja saatavuus ovat esimerkinomaisia, eivät reaaliaikaisia.</p></div>
           </article>
           <article class="project">
             <div class="project-art"><div class="app-window nutri-window"><img class="original-project-image" src="assets/nutrisuomi-lake.jpg" alt="NutriSuomi - alkuperäinen visuaalinen teema"><div class="nutri-site-mark"><i>N</i> NutriSuomi</div></div><div class="ferment-tag">✳ sesonki · kaksikielinen</div></div>
-            <div class="project-content"><div class="project-label">02 / Ruoka ja tekoäly</div><h3>NutriSuomi</h3><p>Suomen- ja venäjänkielinen ruokasivusto, jossa on resepti-ideoita, paikallisia tuotteita ja kuvitettu fermentointiopas.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">suomi / venäjä</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">AVAA SIVUSTO ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Tuotelistat ovat esimerkkejä; sisältö ei ole terveysneuvontaa.</p></div>
+            <div class="project-content"><div class="project-label">02 / Ruoka ja tekoäly</div><h3>NutriSuomi</h3><p>Auttaa suomen- ja venäjänkielisiä käyttäjiä löytämään sesonkiruokia, reseptiideoita ja yksinkertaisia fermentointivinkkejä arkeen.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">suomi / venäjä</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">AVAA SIVUSTO ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Tuotelistat ovat esimerkkejä; sisältö ei ole terveysneuvontaa.</p></div>
           </article>
         </div>
       </div>

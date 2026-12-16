@@ -58,6 +58,31 @@
     .nutri-site-mark{position:absolute;left:16px;top:14px;display:flex;align-items:center;gap:8px;color:white;font:700 16px Manrope,sans-serif;text-shadow:0 2px 12px #183b59}
     .nutri-site-mark i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#b8d9a5;color:#183b59;font-style:normal;font-size:17px}
     @media(max-width:520px){.languages{gap:1px;padding-left:4px}.languages a{padding:6px 4px;font-size:9px}.nav-right{gap:8px}}
+    .hero h1{letter-spacing:-.055em}
+    .hero h1 em{letter-spacing:-.055em}
+    .lead{font-size:17px;line-height:1.65}
+    .button,.nav .contact-link{font-family:'DM Sans',sans-serif}
+    .nav a{font-family:'DM Sans',sans-serif}
+    .tag,.project-label,.eyebrow,.footer-note,.step-num{font-size:11px}
+    .project-content p{font-size:15px;line-height:1.65;min-height:72px}
+    .project-link{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .project-link:hover{color:var(--purple);border-bottom-color:var(--purple)}
+    .project-actions{display:flex;gap:18px;flex-wrap:wrap}
+    .project-actions .project-link:first-child::after{content:' →';transition:.2s}
+    .project-actions .project-link:first-child:hover::after{transform:translateX(3px)}
+    .project:hover{transform:translateY(-6px);box-shadow:0 20px 55px #286c9522}
+    .project-art{overflow:hidden}
+    .original-project-image{transition:transform .35s ease}
+    .project:hover .original-project-image{transform:scale(1.025)}
+    .hero h1{letter-spacing:-.055em}
+    .hero h1 em{letter-spacing:-.055em}
+    .lead{font-size:17px;line-height:1.65}
+    .button,.nav .contact-link,.nav a{font-family:'DM Sans',sans-serif}
+    .tag,.project-label,.eyebrow,.footer-note,.step-num{font-size:11px}
+    .project-link{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.02em;transition:.2s}
+    .project-link:hover{color:var(--purple);border-bottom-color:var(--purple)}
+    .project:hover{transform:translateY(-6px);box-shadow:0 20px 55px #286c9522}
+    .project-actions .project-link:first-child::after{content:' →'}
   </style>
 </head>
 <body>
@@ -73,7 +98,7 @@
     <div class="wrap hero">
       <div>
         <div class="eyebrow">AI &amp; product engineering · Finland</div>
-        <h1>Small ideas.<br><em>Useful</em> AI.</h1>
+        <h1>Useful AI for<br><em>everyday life.</em></h1>
         <p class="lead">I build thoughtful web and AI prototypes that make everyday tasks easier. Available for small pilot projects with teams in Finland and the Nordics.</p>
         <div class="hero-actions"><a class="button dark" href="#contact">Tell me what you’re working on <span class="arrow">↗</span></a><a class="button text" href="#work">See selected work <span class="arrow">↓</span></a></div>
         <div class="hero-note"><i class="dot"></i> Open to first client projects and collaborations</div>
@@ -87,15 +112,15 @@
     <div class="ribbon"><div class="wrap ribbon-inner"><span>Focus</span><strong>AI-assisted experiences</strong><strong>Useful web applications</strong><strong>Fast, thoughtful prototypes</strong></div></div>
     <section class="projects" id="work">
       <div class="wrap">
-        <div class="section-head"><div><div class="eyebrow">Independent projects</div><h2>Work in progress,<br>made with purpose.</h2></div><p>Two hands-on projects exploring how digital tools can make food planning and everyday choices a little simpler.</p></div>
+        <div class="section-head"><div><div class="eyebrow">Selected projects</div><h2>Small tools that<br>solve real problems.</h2></div><p>Two practical projects that make food planning and everyday choices clearer, faster and more useful.</p></div>
         <div class="project-grid">
           <article class="project">
             <div class="project-art"><div class="app-window lunch-window"><img class="original-project-image" src="assets/lunch-budget-header.png" alt="Lunch Budget Finland original interface"></div></div>
-            <div class="project-content"><div class="project-label">01 / Food planning</div><h3>Lunch Budget Finland</h3><p>A multilingual recipe and meal-planning app for Finland, with budget ideas and a seasonal recipe assistant.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 languages</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">VIEW WEBSITE ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Store prices and availability are illustrative, not live data.</p></div>
+            <div class="project-content"><div class="project-label">01 / Food planning</div><h3>Lunch Budget Finland</h3><p>Helps users compare lunch ideas and plan a whole week around their budget, with practical recipes in four languages.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Gemini API</span><span class="tag">4 languages</span></div><div class="project-actions"><a class="project-link" href="http://127.0.0.1:4173/" target="_blank" rel="noreferrer">VIEW WEBSITE ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/lunch-budget-finland" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Store prices and availability are illustrative, not live data.</p></div>
           </article>
           <article class="project">
             <div class="project-art"><div class="app-window nutri-window"><img class="original-project-image" src="assets/nutrisuomi-lake.jpg" alt="NutriSuomi original visual theme"><div class="nutri-site-mark"><i>N</i> NutriSuomi</div></div><div class="ferment-tag">✳ seasonal · bilingual</div></div>
-            <div class="project-content"><div class="project-label">02 / Food &amp; AI</div><h3>NutriSuomi</h3><p>A Finnish and Russian food inspiration site with recipe generation, local product ideas and an illustrated fermentation guide.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">Finnish / Russian</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">VIEW WEBSITE ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Product lists are examples; content is not medical advice.</p></div>
+            <div class="project-content"><div class="project-label">02 / Food &amp; AI</div><h3>NutriSuomi</h3><p>Helps Finnish and Russian speakers discover seasonal food, recipe ideas and simple fermentation steps for everyday life.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Grok API</span><span class="tag">Finnish / Russian</span></div><div class="project-actions"><a class="project-link" href="http://localhost:3000/" target="_blank" rel="noreferrer">VIEW WEBSITE ↗</a> <a class="project-link" href="https://github.com/viktorianazarova4949-art/nutrisuomi" target="_blank" rel="noreferrer">GITHUB ↗</a></div><p class="fineprint">Product lists are examples; content is not medical advice.</p></div>
           </article>
         </div>
       </div>
